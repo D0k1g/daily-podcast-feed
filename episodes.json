@@ -1,0 +1,1672 @@
+[
+  {
+    "id": "daily-brief-2026-12-19",
+    "date": "2026-12-19",
+    "title": "AI巨头主动踩刹车，算力烧到核电站",
+    "summary": "Anthropic给下一代Opus限速、谷歌Gemini Helium成本仅三成、亚马逊自建核电站供电AI，以及青少年心理健康改善背后社交媒体之辩未休。",
+    "cast": "恬豆 × 又一",
+    "audio_file": "audio/2026-12-19.mp3",
+    "file_size": 5812183,
+    "duration_sec": 363,
+    "created_at": "2026-12-19T02:41:39.424428+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "今天这简报头两条放一起看特别有意思。一条是Anthropic主动给下一代Opus限速，不让它参与预训练研究；另一条谷歌Gemini Helium发布，智能追平Opus 5.5，成本却只有三成。一个踩刹车，一个踩油门。",
+        "start_ms": 3500,
+        "end_ms": 22909
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，这就是今天的主线。AI巨头在能力与安全之间开始主动做取舍了。Anthropic那个限速，说白了就是不让AI去造更强的AI，怕失控。谷歌那边呢，用效率优化把成本打下来，开发者用同等任务更便宜。",
+        "start_ms": 23228,
+        "end_ms": 43133
+      },
+      {
+        "speaker": "HostA",
+        "text": "那Anthropic这么一限，开发者是不是就少了很多‘每代暴涨’的套利窗口？",
+        "start_ms": 43541,
+        "end_ms": 50307
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错，模型迭代会更平滑，靠代差红利吃饭的窗口收窄。但换个角度，这其实是安全治理从口号变成产品约束的样本。以后AI公司可能都得在发布时交代一句：这代能力我们主动压了多少。",
+        "start_ms": 50809,
+        "end_ms": 68363
+      },
+      {
+        "speaker": "HostA",
+        "text": "那谷歌这个成本三成，是真的降价了吗？",
+        "start_ms": 68773,
+        "end_ms": 72535
+      },
+      {
+        "speaker": "HostB",
+        "text": "没降API价格，是靠推理效率和执行纪律省出来的。编程那块medium档位成本降了20%到30%，还支持100万token上下文。对独立开发者来说，毛利空间直接变大了。",
+        "start_ms": 73041,
+        "end_ms": 88636
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有OpenAI那个GPT-Live-1.2，能同时听、说、看，还带实时视频和屏幕共享。这跟普通人有什么关系？",
+        "start_ms": 89184,
+        "end_ms": 99764
+      },
+      {
+        "speaker": "HostB",
+        "text": "关系大了。以前AI是打字框，现在变成能看你屏幕的对话伙伴。全双工就是双方同时说话不互相打断，体验接近真人通话。客服、教育、陪伴类应用会冒出一批新的。",
+        "start_ms": 100204,
+        "end_ms": 116322
+      },
+      {
+        "speaker": "HostA",
+        "text": "开源这边也有好玩的。Ollama支持本地跑MolmoWeb2浏览器Agent了，看截图就能操作网页。",
+        "start_ms": 116777,
+        "end_ms": 124614
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，本地跑意味着数据不出机器、成本可控。适合做自动化测试和内部工具。独立创业者拿它验证‘AI代操作网页’的产品，成本很低。",
+        "start_ms": 124993,
+        "end_ms": 137192
+      },
+      {
+        "speaker": "HostA",
+        "text": "Immich v4.0也发布了，自托管相册大版本升级。Hacker News上172赞。",
+        "start_ms": 137602,
+        "end_ms": 145021
+      },
+      {
+        "speaker": "HostB",
+        "text": "这是Google Photos的替代品，照片存自己硬盘。云相册涨价、隐私、服务关停，这些担忧一直有。自托管和隐私是稳定需求，普通人至少得有个本地备份方案。",
+        "start_ms": 145390,
+        "end_ms": 160280
+      },
+      {
+        "speaker": "HostA",
+        "text": "然后有个挺吓人的：思科防火墙爆CVSS 10.0满分漏洞，正被黑客利用，在线相关主机超过13.2万台。",
+        "start_ms": 160667,
+        "end_ms": 172213
+      },
+      {
+        "speaker": "HostB",
+        "text": "这个对运维是必须立刻打补丁的事。普通人可能觉得防火墙离自己远，但企业网络设备一旦失守，影响远超单台电脑。",
+        "start_ms": 172700,
+        "end_ms": 183462
+      },
+      {
+        "speaker": "HostA",
+        "text": "商业这边，FTC和DOJ表态了，‘反向收购’式挖人也要过反垄断审查。就是只挖团队和技术、不买公司主体那种。",
+        "start_ms": 183889,
+        "end_ms": 194834
+      },
+      {
+        "speaker": "HostB",
+        "text": "过去常被用来绕开审查，AI时代特别常见。现在这条路变慢变复杂了，独立创业者‘被巨头高价挖走团队’的退出路径，成本上升。",
+        "start_ms": 195229,
+        "end_ms": 207951
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有PBS地方台差点丢了50TB、七十年影像，因为云服务商倒闭。最后打官司才取回数据。",
+        "start_ms": 208284,
+        "end_ms": 217505
+      },
+      {
+        "speaker": "HostB",
+        "text": "活教材。云盘不是保险箱，重要数据至少要有本地副本和可导出格式。服务商倒闭、合同纠纷，都可能让你看得见拿不回。",
+        "start_ms": 217886,
+        "end_ms": 230033
+      },
+      {
+        "speaker": "HostA",
+        "text": "宏观这块，亚马逊要在宾州核电站旁边建十几座小型反应堆，给AI供电，总装机最高960兆瓦。",
+        "start_ms": 230385,
+        "end_ms": 240181
+      },
+      {
+        "speaker": "HostB",
+        "text": "1吉瓦大概够80万户家庭用电，AI数据中心耗电已经大到要自建电源了。算力扩张把能源变成硬约束，电力资产和核电供应链的长期价值被重估。",
+        "start_ms": 240591,
+        "end_ms": 254384
+      },
+      {
+        "speaker": "HostA",
+        "text": "然后美联储‘三把手’威廉姆斯说，AI烧钱推高通胀，可能还得继续加息。",
+        "start_ms": 254692,
+        "end_ms": 261693
+      },
+      {
+        "speaker": "HostB",
+        "text": "AI热潮不只影响科技股，还通过投资需求推高利率水位。高利率环境下，现金和短债的吸引力上升，追高成长资产得谨慎点。",
+        "start_ms": 262167,
+        "end_ms": 274288
+      },
+      {
+        "speaker": "HostA",
+        "text": "美国还拟强制AI芯片装‘远程关闭开关’，安全专家和英伟达都反对。",
+        "start_ms": 274609,
+        "end_ms": 281949
+      },
+      {
+        "speaker": "HostB",
+        "text": "出口管制从‘卖不卖’延伸到‘卖出去还能不能管’。但远程控制通道本身也可能被滥用。芯片供应链的地缘政治风险在上升，这是半导体板块的长期变量。",
+        "start_ms": 282255,
+        "end_ms": 296048
+      },
+      {
+        "speaker": "HostA",
+        "text": "最后这个认知加餐挺有意思：青少年心理健康指标改善了，但社交媒体是不是元凶的辩论还没完。",
+        "start_ms": 296513,
+        "end_ms": 305003
+      },
+      {
+        "speaker": "HostB",
+        "text": "核心是区分‘结果改善’和‘原因消除’。海特有个蛀牙与氟化物的类比：问题缓解了，不代表原始风险因素变无害了，还得持续监控底层机制。",
+        "start_ms": 305512,
+        "end_ms": 319200
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有个‘单一原因谬误’，社交媒体可能不是直接伤害，而是高效传播规范的渠道。",
+        "start_ms": 319713,
+        "end_ms": 327915
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，商业分析里也要区分直接因果和间接影响。数据意外好转时，主动找反方观点做压力测试。这种红队思维，投资决策里也用得上。",
+        "start_ms": 328425,
+        "end_ms": 341094
+      },
+      {
+        "speaker": "HostA",
+        "text": "顺手学一句英文，mistake A for B，把A误认为B。原句说别把年轻人的韧性，误认为我们创造的数字环境是安全的。",
+        "start_ms": 341588,
+        "end_ms": 352768
+      },
+      {
+        "speaker": "HostB",
+        "text": "这句挺扎心。表象和本质，相关性跟因果性，别搞混了。",
+        "start_ms": 353083,
+        "end_ms": 359196
+      }
+    ]
+  },
+  {
+    "id": "daily-brief-2026-12-18",
+    "date": "2026-12-18",
+    "title": "AI算力账单与科研新分工",
+    "summary": "美光HBM指引暴露算力经济真实成本，Anthropic用AI批量发现假说并设巨额奖金，全球加息潮下AI借贷风险抬头。",
+    "cast": "恬豆 × 又一",
+    "audio_file": "audio/2026-12-18.mp3",
+    "file_size": 5747817,
+    "duration_sec": 359,
+    "created_at": "2026-12-18T05:58:50.982110+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "今天这简报，我第一眼看到的是美光营收暴增366%，股价却跳水7%，这什么魔幻剧情？",
+        "start_ms": 3500,
+        "end_ms": 13479
+      },
+      {
+        "speaker": "HostB",
+        "text": "说明市场看的不是过去一个季度，而是未来两年。AI算力链已经从缺货涨价，进入高景气但融资和监管风险抬头的阶段了。",
+        "start_ms": 13891,
+        "end_ms": 25829
+      },
+      {
+        "speaker": "HostA",
+        "text": "那普通人是不是该关心电费了？我看到Meta那个数据中心，居民电费可能要分摊。",
+        "start_ms": 26255,
+        "end_ms": 33073
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，AI的瓶颈正从芯片转向电力和土地。Meta在路易斯安那建数据中心，电力公司要新建七座燃气电厂，成本很可能转嫁给附近居民。",
+        "start_ms": 33544,
+        "end_ms": 46736
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以AI不是免费的，最后账单还是落到普通人头上？",
+        "start_ms": 47187,
+        "end_ms": 51785
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错。算力扩张会体现在电价、土地和审批博弈上。关注电力、液冷这些配套环节，比追模型新闻更有长期价值。",
+        "start_ms": 52323,
+        "end_ms": 63608
+      },
+      {
+        "speaker": "HostA",
+        "text": "那Anthropic那条呢？用AI批量发现科学假说，还拿1亿美元资助验证，听着像科幻。",
+        "start_ms": 63972,
+        "end_ms": 72331
+      },
+      {
+        "speaker": "HostB",
+        "text": "这是把模型变成科研流水线的上游环节。Claude在公开数据里搜出数万条候选发现，主要集中在生物学，最有希望的整理成开放目录，让科学家去验证。",
+        "start_ms": 72756,
+        "end_ms": 86627
+      },
+      {
+        "speaker": "HostA",
+        "text": "那它图什么？做慈善？",
+        "start_ms": 86982,
+        "end_ms": 89202
+      },
+      {
+        "speaker": "HostB",
+        "text": "商业逻辑是用开放目录和资助绑定科研生态，积累数据与声誉，也可能催生新的药物或生物技术标的。对创业者来说，AI生成假说加人类验证，这个新分工里有很多工具机会。",
+        "start_ms": 89658,
+        "end_ms": 106820
+      },
+      {
+        "speaker": "HostA",
+        "text": "说到钱，摩根士丹利那个AI借贷潮预警，是不是意味着中小AI公司要遭殃？",
+        "start_ms": 107308,
+        "end_ms": 114257
+      },
+      {
+        "speaker": "HostB",
+        "text": "它预计2027年是本轮借贷高峰，AI融资将占全球募资总额逾15%。但科技债利差已经扩到三年新高，市场对烧钱的容忍度在下降。",
+        "start_ms": 114720,
+        "end_ms": 128513
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以高杠杆加高估值，一旦融资成本抬升，最先受伤的就是靠借钱扩张的中小公司？",
+        "start_ms": 129042,
+        "end_ms": 137532
+      },
+      {
+        "speaker": "HostB",
+        "text": "对。泡沫破裂证据还不充分，但风险信号已经亮了。普通人要意识到，AI叙事已经从股权市场蔓延到债市了。",
+        "start_ms": 137958,
+        "end_ms": 147989
+      },
+      {
+        "speaker": "HostA",
+        "text": "那日本和欧洲加息，跟这个也有关系？",
+        "start_ms": 148513,
+        "end_ms": 152170
+      },
+      {
+        "speaker": "HostB",
+        "text": "有。日本核心通胀创一年新高，市场普遍预期加息。日本长期是全球廉价资金来源，一旦加息，借日元投资海外资产的套利交易会收缩，可能引发全球资金回流。",
+        "start_ms": 152643,
+        "end_ms": 169205
+      },
+      {
+        "speaker": "HostA",
+        "text": "欧洲央行也跟着加，通胀要到2029年才回2%？",
+        "start_ms": 169731,
+        "end_ms": 174877
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，全球主要央行重新进入抗通胀模式，不是市场期待的降息周期。房贷、消费贷利率短期难降，存款和债券收益率维持高位。",
+        "start_ms": 175203,
+        "end_ms": 188238
+      },
+      {
+        "speaker": "HostA",
+        "text": "那减肥药那条呢？诺和诺德获批了，但效果不如礼来，年销售额预期从200亿骤降到49亿？",
+        "start_ms": 188783,
+        "end_ms": 198579
+      },
+      {
+        "speaker": "HostB",
+        "text": "这就是疗效数据决定定价权。减肥药市场从有没有进入谁更好更便宜，相关药企股价波动会加大。围绕用药管理、体重追踪的数字健康工具还有空间。",
+        "start_ms": 198978,
+        "end_ms": 213607
+      },
+      {
+        "speaker": "HostA",
+        "text": "开源那边，Mistral承认能力不如中国对手，但主打便宜，这对开发者是好事？",
+        "start_ms": 214085,
+        "end_ms": 221425
+      },
+      {
+        "speaker": "HostB",
+        "text": "预算有限的开发者和中小企业是利好。可以用低成本模型跑批量任务，关键环节再调用更强模型。多模型混用、按任务选性价比，正成为标准做法。",
+        "start_ms": 221742,
+        "end_ms": 235796
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有Ollama支持浏览器智能体，普通人在自己电脑上就能跑？",
+        "start_ms": 236262,
+        "end_ms": 241931
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，2B到27B多种尺寸，看截图自动操作网页。适合做自动化办公、网页数据采集这些小工具，但本地小模型在复杂网页上成功率有限，先做垂直场景验证。",
+        "start_ms": 242442,
+        "end_ms": 257253
+      },
+      {
+        "speaker": "HostA",
+        "text": "那个80岁非程序员用Claude在iPad上做出产品，这个案例挺触动我的。",
+        "start_ms": 257678,
+        "end_ms": 264182
+      },
+      {
+        "speaker": "HostB",
+        "text": "价值不在产品本身，而在于自然语言即开发工具，让非技术人群能独立完成从想法到上线。领域知识和人生阅历可能比编程能力更稀缺。",
+        "start_ms": 264506,
+        "end_ms": 278142
+      },
+      {
+        "speaker": "HostA",
+        "text": "但上线只是第一步，获客和留存还是硬仗。",
+        "start_ms": 278578,
+        "end_ms": 282522
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错。AI把执行门槛拉低后，独特视角和选题才是护城河。",
+        "start_ms": 282995,
+        "end_ms": 289082
+      },
+      {
+        "speaker": "HostA",
+        "text": "最后那个认知加餐，用概率和历史下注，别猜涨跌，这个怎么落地？",
+        "start_ms": 289472,
+        "end_ms": 296185
+      },
+      {
+        "speaker": "HostB",
+        "text": "作者没给单一目标价，而是两个情景加概率，75%涨20%，25%跌15%。迁移到工作决策，先列出最可能的两三个结果及主观概率，再分配资源。",
+        "start_ms": 296507,
+        "end_ms": 312625
+      },
+      {
+        "speaker": "HostA",
+        "text": "那历史基准率呢？",
+        "start_ms": 313076,
+        "end_ms": 314826
+      },
+      {
+        "speaker": "HostB",
+        "text": "过去100年美股约75%的年份上涨，做判断前先问这类事情的历史基础概率是多少，避免被近期新闻带偏。评估新业务成功率，先查行业基准存活率。",
+        "start_ms": 315247,
+        "end_ms": 329458
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有那句英文表达，more like the house than the degenerate gambler，更像赌场庄家而非烂赌徒。",
+        "start_ms": 329924,
+        "end_ms": 338283
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，长期投资者靠的是正期望值，不是单次运气。年度收益近乎随机，别因去年涨了就追，设定再平衡规则和长期持有纪律，把精力放在成本、税负和资产配置上。",
+        "start_ms": 338603,
+        "end_ms": 355165
+      }
+    ]
+  },
+  {
+    "id": "daily-brief-2026-12-17-vtuber",
+    "date": "2026-12-17",
+    "title": "AI长出“手脚”，成本开始算账",
+    "summary": "Anthropic让AI操控硬件，Meta给员工AI用量设限，机器人流量首超人类；美联储警告AI融资风险，全球加息潮下，AI投资周期面临考验。",
+    "cast": "恬豆 × 又一",
+    "audio_file": "audio/2026-12-17.mp3",
+    "file_size": 5430168,
+    "duration_sec": 339,
+    "created_at": "2026-12-17T01:29:13.471640+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "今天简报信息量爆炸，但最抓我的就两点：AI不光会聊天了，还能动手干活；而且大厂开始给AI成本踩刹车了。",
+        "start_ms": 3500,
+        "end_ms": 14262
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，这两件事其实是一体两面。AI从屏幕走向物理世界，能干的活多了，账单也跟着涨。Meta给员工设token额度，就是算账开始的信号。",
+        "start_ms": 14729,
+        "end_ms": 27033
+      },
+      {
+        "speaker": "HostA",
+        "text": "那先聊最重磅的，Anthropic和Arm搞的那个硬件标准，真能把机器人集成从几周缩到几小时？",
+        "start_ms": 27435,
+        "end_ms": 35794
+      },
+      {
+        "speaker": "HostB",
+        "text": "它叫MHS，简单说就是给AI一个通用USB接口。以前控制不同品牌的机械臂得写一堆适配代码，现在统一接口，AI直接调用，200家客户已经落地了。",
+        "start_ms": 36257,
+        "end_ms": 50363
+      },
+      {
+        "speaker": "HostA",
+        "text": "那是不是意味着，小团队也能做实验室自动化了？",
+        "start_ms": 50808,
+        "end_ms": 54752
+      },
+      {
+        "speaker": "HostB",
+        "text": "门槛确实降了。以前得懂硬件协议，现在会调API就行。英飞凌、英伟达系机器人公司都加入了，生态在铺开。",
+        "start_ms": 55189,
+        "end_ms": 65769
+      },
+      {
+        "speaker": "HostA",
+        "text": "但Meta那边就很有意思了，给员工设token额度，连自己人都要省着用？",
+        "start_ms": 66139,
+        "end_ms": 72408
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，按岗位分五类封顶。token就是AI的计费单位，用量越大越烧钱。Meta这步棋说明，AI竞争从抢效率进入算账阶段了。",
+        "start_ms": 72869,
+        "end_ms": 85356
+      },
+      {
+        "speaker": "HostA",
+        "text": "那对独立开发者来说，是不是得把省token当成卖点了？",
+        "start_ms": 85733,
+        "end_ms": 90357
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错。能帮客户省token的工具会有市场。另外，个人也得有这财商，AI用量就是真金白银。",
+        "start_ms": 90851,
+        "end_ms": 99759
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有一条挺震撼的，Cloudflare说机器人流量第一次超过人类了。",
+        "start_ms": 100191,
+        "end_ms": 106278
+      },
+      {
+        "speaker": "HostB",
+        "text": "互联网更忙了，但也更孤独了。爬虫、数据采集器、自动化脚本，把真人流量稀释了。靠访问量变现的模式得重估。",
+        "start_ms": 106813,
+        "end_ms": 117993
+      },
+      {
+        "speaker": "HostA",
+        "text": "那普通人看到的热搜、评论，可能很多都不是真人？",
+        "start_ms": 118363,
+        "end_ms": 122961
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，得培养数据溯源意识。做产品的也得盯真实留存，别看访问量就高兴。",
+        "start_ms": 123262,
+        "end_ms": 129975
+      },
+      {
+        "speaker": "HostA",
+        "text": "接下来聊两个小工具，Ollama支持英伟达的决策模型，这个跟聊天模型有啥区别？",
+        "start_ms": 130315,
+        "end_ms": 137316
+      },
+      {
+        "speaker": "HostB",
+        "text": "它不跟你长篇大论，直接输出是/否概率和评分。比如判断报错紧急程度，本地跑，不依赖云端，省成本还保隐私。",
+        "start_ms": 137694,
+        "end_ms": 148143
+      },
+      {
+        "speaker": "HostA",
+        "text": "那开源视频会议MiroTalk LK呢？",
+        "start_ms": 148506,
+        "end_ms": 151562
+      },
+      {
+        "speaker": "HostB",
+        "text": "自托管、端到端加密，不依赖大厂。对担心数据被收集的团队是替代方案，也说明隐私可控本身就是产品价值。",
+        "start_ms": 152057,
+        "end_ms": 162872
+      },
+      {
+        "speaker": "HostA",
+        "text": "独立开发这边，80岁老人用AI做智慧游乐场，Show HN高赞，这故事挺打动人的。",
+        "start_ms": 163213,
+        "end_ms": 171102
+      },
+      {
+        "speaker": "HostB",
+        "text": "它说明AI降低了创造门槛，年龄不是障碍。人格化叙事比功能堆砌更打动人，独特的生活经验才是稀缺品。",
+        "start_ms": 171591,
+        "end_ms": 182693
+      },
+      {
+        "speaker": "HostA",
+        "text": "但苹果Vision Pro门店停售，自家员工说像死产品，这对比有点惨烈。",
+        "start_ms": 183021,
+        "end_ms": 189656
+      },
+      {
+        "speaker": "HostB",
+        "text": "技术炫技不等于市场买单。3499美元太贵，内容少，佩戴不适。苹果可能转向智能眼镜，赛道要切换了。",
+        "start_ms": 190126,
+        "end_ms": 201228
+      },
+      {
+        "speaker": "HostA",
+        "text": "宏观这块，美联储警告AI数据中心循环融资风险，还启动了压力测试，这是官方首次把AI泡沫摆上台面吧？",
+        "start_ms": 201592,
+        "end_ms": 211806
+      },
+      {
+        "speaker": "HostB",
+        "text": "对。芯片商、云厂商、AI公司互相投资下单，账面繁荣但真实需求存疑。普通人理财别全押单一叙事，融资环境可能更紧。",
+        "start_ms": 212179,
+        "end_ms": 225867
+      },
+      {
+        "speaker": "HostA",
+        "text": "而且欧洲央行和英国央行可能跟进加息，全球利率年末再抬升。",
+        "start_ms": 226274,
+        "end_ms": 232439
+      },
+      {
+        "speaker": "HostB",
+        "text": "借钱更贵，存款利息更高，但压制股市和房贷。高杠杆买房、创业贷款要谨慎，现金流比估值重要。",
+        "start_ms": 232944,
+        "end_ms": 243393
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有美光跟苹果签85亿美元内存大单，台积电226亿在得州建2纳米厂，存储过剩恐慌缓解了？",
+        "start_ms": 243771,
+        "end_ms": 253619
+      },
+      {
+        "speaker": "HostB",
+        "text": "大客户长约是半导体周期见底的信号。但先进制程美国造会推高成本，长期看电子产品价格难降。",
+        "start_ms": 254074,
+        "end_ms": 263530
+      },
+      {
+        "speaker": "HostA",
+        "text": "最扎眼的是Anthropic数据中心合作方发债利率高达10.25%，这融资成本也太高了。",
+        "start_ms": 263842,
+        "end_ms": 272933
+      },
+      {
+        "speaker": "HostB",
+        "text": "远高于普通企业债，说明市场对AI基建风险定价很高。算力扩张越来越依赖高成本债务，一旦需求不及预期，链条上公司最先承压。",
+        "start_ms": 273323,
+        "end_ms": 286463
+      },
+      {
+        "speaker": "HostA",
+        "text": "最后看认知加餐，AI重塑科学那篇，核心启发是别孤立评估工具，要构建组合工作流？",
+        "start_ms": 286910,
+        "end_ms": 296419
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，LLM拆解问题、智能体执行、专业工具计算，三者互补。科学家每周省8小时，但关键是拿这时间探索新问题，不是线性加速。",
+        "start_ms": 296914,
+        "end_ms": 310289
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有个词叫瓶颈向下游转移，什么意思？",
+        "start_ms": 310619,
+        "end_ms": 314746
+      },
+      {
+        "speaker": "HostB",
+        "text": "上游变容易了，验证和质量控制就成了新稀缺资源。得提前给下游验证留预算和流程，不然错误扩散更快。",
+        "start_ms": 315119,
+        "end_ms": 325228
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以AI越强，越得会问问题、会验证。",
+        "start_ms": 325529,
+        "end_ms": 329369
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错，稀缺的不是编码能力，是独特的生活经验和判断力。",
+        "start_ms": 329849,
+        "end_ms": 335309
+      }
+    ]
+  },
+  {
+    "id": "option-a-en-human-slow",
+    "date": "2026-12-17",
+    "title": "[方案A · 真人慢速全英] Why Venting Makes You Angrier",
+    "summary": "Discover why blowing off steam can backfire, and learn simple, science-backed ways to actually cool down.",
+    "cast": "Sarah (美式女声) × Warm Storyteller (美式男声) · 0.85x",
+    "audio_file": "audio/2026-12-17-option-a-en-human-slow.mp3",
+    "file_size": 2990123,
+    "duration_sec": 187,
+    "created_at": "2026-12-16T16:17:54.216050+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "You know, when I'm angry, I usually call a friend and vent. It feels good, right?",
+        "start_ms": 3500,
+        "end_ms": 9378,
+        "zh": "你知道，我生气的时候通常会打电话给朋友吐槽。感觉挺爽的，对吧？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Actually, that might be making things worse. Research shows venting can keep you angry.",
+        "start_ms": 9865,
+        "end_ms": 16030,
+        "zh": "其实，那可能让事情更糟。研究表明发泄会让你更生气。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "Wait, really? But it feels so satisfying in the moment.",
+        "start_ms": 16429,
+        "end_ms": 21053,
+        "zh": "等一下，真的吗？但当时感觉特别解气啊。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Yeah, it's a trap. A 2002 study found that punching a bag actually increased anger.",
+        "start_ms": 21602,
+        "end_ms": 28524,
+        "zh": "是啊，这是个陷阱。2002年的一项研究发现，打沙袋反而会增加愤怒。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "So hitting things doesn't help? What about screaming into a pillow?",
+        "start_ms": 28907,
+        "end_ms": 33661,
+        "zh": "所以打东西没用？那对着枕头尖叫呢？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Same thing. A 2024 meta-analysis looked at over 150 studies and found high-arousal activities don't work.",
+        "start_ms": 34210,
+        "end_ms": 43379,
+        "zh": "也一样。2024年的一项荟萃分析查看了150多项研究，发现高唤醒活动不起作用。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "High-arousal? You mean things that get your heart pumping?",
+        "start_ms": 43896,
+        "end_ms": 48102,
+        "zh": "高唤醒？你是指让心跳加速的事情？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Exactly. Punching, screaming, even ranting. They keep you in a revved-up state.",
+        "start_ms": 48616,
+        "end_ms": 55225,
+        "zh": "没错。打、尖叫，甚至吐槽。它们让你保持在一个亢奋状态。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "So what actually works? Deep breathing?",
+        "start_ms": 55686,
+        "end_ms": 59160,
+        "zh": "那什么真正有效？深呼吸？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Yes, low-arousal activities like deep breathing or just pausing can defuse anger.",
+        "start_ms": 59644,
+        "end_ms": 66018,
+        "zh": "对，低唤醒活动，比如深呼吸或者只是暂停一下，可以化解愤怒。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "But it's hard to resist the urge to rant. How do you practice that?",
+        "start_ms": 66394,
+        "end_ms": 71305,
+        "zh": "但很难忍住不吐槽啊。怎么练习呢？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Start small. Next time you're annoyed, take a breath before you speak. Just one breath.",
+        "start_ms": 71736,
+        "end_ms": 78502,
+        "zh": "从小事开始。下次你烦的时候，说话前先吸一口气。就一口气。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "That sounds doable. But sometimes I feel like I need to let it out.",
+        "start_ms": 78873,
+        "end_ms": 83549,
+        "zh": "听起来可行。但有时我觉得我需要发泄出来。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "I get that. But think of it like scratching a mosquito bite. It feels good but makes it itch more.",
+        "start_ms": 84001,
+        "end_ms": 90662,
+        "zh": "我懂。但你可以把它想象成抓蚊子包。抓的时候爽，但会越抓越痒。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "So venting is like scratching? It keeps the anger alive?",
+        "start_ms": 91005,
+        "end_ms": 95916,
+        "zh": "所以吐槽就像抓痒？它让愤怒持续存在？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Exactly. Your mind keeps replaying what irked you. That's why you stay angry.",
+        "start_ms": 96256,
+        "end_ms": 102081,
+        "zh": "没错。你的大脑不断回放让你恼火的事。这就是为什么你一直生气。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "Then what should I do instead? Just sit quietly?",
+        "start_ms": 102600,
+        "end_ms": 107015,
+        "zh": "那我该怎么办？就安静坐着？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Not necessarily. You can change your environment. Take a walk, listen to music, or do something distracting.",
+        "start_ms": 107482,
+        "end_ms": 114849,
+        "zh": "不一定。你可以改变环境。散散步、听听音乐，或者做点分散注意力的事。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "Distraction? But I thought we should face our feelings.",
+        "start_ms": 115202,
+        "end_ms": 119617,
+        "zh": "分散注意力？但我以为我们应该面对自己的感受。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "There's a time for that, but when you're boiling, distraction can help you cool down first.",
+        "start_ms": 119927,
+        "end_ms": 125648,
+        "zh": "有面对的时候，但当你怒火中烧时，分散注意力可以帮你先降温。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "That makes sense. So pause, breathe, and maybe do something else.",
+        "start_ms": 126035,
+        "end_ms": 132148,
+        "zh": "有道理。所以暂停、呼吸，也许做点别的事。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Right. And if you must talk about it, wait until you're calmer. Then you can problem-solve.",
+        "start_ms": 132476,
+        "end_ms": 138745,
+        "zh": "对。如果你非得说，等到冷静下来再说。那时你可以解决问题。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "So instead of ranting, I should wait and then discuss?",
+        "start_ms": 139225,
+        "end_ms": 143535,
+        "zh": "所以不要吐槽，而是等会儿再讨论？"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Yes. And if you need to express anger, try writing it down. That's low-arousal and private.",
+        "start_ms": 144030,
+        "end_ms": 151188,
+        "zh": "对。如果你需要表达愤怒，试着写下来。那是低唤醒且私密的。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "Writing? I've never tried that. But it might help.",
+        "start_ms": 151634,
+        "end_ms": 155605,
+        "zh": "写下来？我没试过。但可能有用。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Give it a shot. The key is to break the cycle. Don't feed the anger.",
+        "start_ms": 156005,
+        "end_ms": 161125,
+        "zh": "试试看。关键是打破循环。不要给愤怒添柴。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "So the next time I'm mad, I'll take a breath and maybe go for a walk.",
+        "start_ms": 161460,
+        "end_ms": 166580,
+        "zh": "所以下次我生气时，我会吸口气，也许去散散步。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "That's a great start. Remember, the goal is to cool down, not to blow off steam.",
+        "start_ms": 166968,
+        "end_ms": 172846,
+        "zh": "这是个很好的开始。记住，目标是降温，而不是发泄。"
+      },
+      {
+        "speaker": "HostA",
+        "text": "Thanks for the tip. I'll try it next time I'm stuck in traffic.",
+        "start_ms": 173323,
+        "end_ms": 177137,
+        "zh": "谢谢你的建议。下次堵车时我会试试。"
+      },
+      {
+        "speaker": "HostB",
+        "text": "Good luck. And if you slip up, don't worry. Just notice and try again.",
+        "start_ms": 177646,
+        "end_ms": 182818,
+        "zh": "祝你好运。如果失手了，别担心。注意到然后下次再试。"
+      }
+    ]
+  },
+  {
+    "id": "option-b-bilingual-vtuber",
+    "date": "2026-12-17",
+    "title": "[方案B · 双语精讲] 越吐槽越气？揭穿发泄的陷阱",
+    "summary": "为什么发泄反而让怒火更旺？从心理学研究到地道英文表达，拆解情绪管理的误区与替代方案。",
+    "cast": "七海 Nana7mi × 阿梓",
+    "audio_file": "audio/2026-12-17-option-b-bilingual-vtuber.mp3",
+    "file_size": 4009943,
+    "duration_sec": 251,
+    "created_at": "2026-12-16T16:17:54.216050+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "你有没有发现，有时候越吐槽越气？我老公就是，路上被人别了一下，能骂一路，结果到了家还黑着脸。",
+        "start_ms": 3500,
+        "end_ms": 11938
+      },
+      {
+        "speaker": "HostB",
+        "text": "这还真不是个例。心理学上有个词叫 catharsis，就是你说的发泄。很多人觉得发泄完就爽了，但研究其实打脸了。",
+        "start_ms": 12274,
+        "end_ms": 23036
+      },
+      {
+        "speaker": "HostA",
+        "text": "等等，catharsis 不是亚里士多德那个悲剧净化理论吗？怎么跟生气扯上了？",
+        "start_ms": 23386,
+        "end_ms": 29473
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，原意是净化，后来引申为情绪释放。但关键在这儿：发泄带来的爽感是暂时的，它反而会让你保持在一种亢奋状态。",
+        "start_ms": 29938,
+        "end_ms": 41641
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以那个打拳击袋的研究是真的？我记得好像说打完之后更 aggressive 了。",
+        "start_ms": 41973,
+        "end_ms": 47433
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错。2002 年有个实验，让生气的参与者打拳击袋，结果发现他们的愤怒不但没降，反而持续甚至放大了，之后表现得更具攻击性。",
+        "start_ms": 47747,
+        "end_ms": 60181
+      },
+      {
+        "speaker": "HostA",
+        "text": "那为什么大家还是觉得吐槽有用？我每次吐槽完确实觉得轻松一点啊。",
+        "start_ms": 60558,
+        "end_ms": 65338
+      },
+      {
+        "speaker": "HostB",
+        "text": "因为那个轻松是即刻的，但你的大脑还在反复回放那件事。英文里有个短语叫 dwell on，就是老想着它。发泄让你 dwell on 愤怒本身。",
+        "start_ms": 65885,
+        "end_ms": 78868
+      },
+      {
+        "speaker": "HostA",
+        "text": "dwell on，我记一下。那要是不发泄，憋着不更难受吗？",
+        "start_ms": 79304,
+        "end_ms": 84084
+      },
+      {
+        "speaker": "HostB",
+        "text": "不是憋着，是换种方式。2024 年有个 meta-analysis，综合了 150 多个研究，发现高唤醒的活动，比如打枕头、尖叫，都没用；反而是低唤醒的，像深呼吸，才有效。",
+        "start_ms": 84426,
+        "end_ms": 100387
+      },
+      {
+        "speaker": "HostA",
+        "text": "高唤醒 low arousal 这个区分有意思。那 vent 这个词呢？跟 rant 一样吗？",
+        "start_ms": 100741,
+        "end_ms": 106592
+      },
+      {
+        "speaker": "HostB",
+        "text": "Vent 更偏倾诉，比如跟朋友倒苦水。Rant 是长篇大论地抱怨。但不管哪个，如果只是重复愤怒，效果都不好。",
+        "start_ms": 106928,
+        "end_ms": 118213
+      },
+      {
+        "speaker": "HostA",
+        "text": "那 blow off steam 呢？我老听人说去 blow off steam。",
+        "start_ms": 118701,
+        "end_ms": 122489
+      },
+      {
+        "speaker": "HostB",
+        "text": "字面是放蒸汽，就是释放压力。但注意，blow off steam 往往通过激烈活动，比如运动或大喊，这恰恰是高唤醒的，可能适得其反。",
+        "start_ms": 123038,
+        "end_ms": 135420
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以正确做法是 cool down？",
+        "start_ms": 135721,
+        "end_ms": 137837
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，cool down 是降温。研究建议深呼吸、暂停、转移注意力。比如你老公在高速上被人别了，可以 practice pausing and taking a breath，然后 change lanes，let it go。",
+        "start_ms": 138285,
+        "end_ms": 152757
+      },
+      {
+        "speaker": "HostA",
+        "text": "let it go 这个我熟。但说起来容易做起来难啊。",
+        "start_ms": 153249,
+        "end_ms": 157272
+      },
+      {
+        "speaker": "HostB",
+        "text": "需要练习。就像肌肉一样，你越练越能控制。而且有个关键：别把发泄当成习惯。一旦形成模式，大脑会把它和缓解挂钩，其实是个陷阱。",
+        "start_ms": 157675,
+        "end_ms": 171494
+      },
+      {
+        "speaker": "HostA",
+        "text": "那如果实在忍不住想 rant 怎么办？",
+        "start_ms": 171869,
+        "end_ms": 174272
+      },
+      {
+        "speaker": "HostB",
+        "text": "可以设定时间限制，比如只吐槽两分钟，然后强制切换。或者用书写代替说话，写下来然后撕掉，这样既表达了，又不会强化情绪回路。",
+        "start_ms": 174591,
+        "end_ms": 187626
+      },
+      {
+        "speaker": "HostA",
+        "text": "我听说有个词叫 lash out，是不是就是爆发？",
+        "start_ms": 188168,
+        "end_ms": 191747
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，lash out 是突然攻击，比如生气时对别人发火。避免 lash out 的关键是识别触发点，提前准备应对策略。",
+        "start_ms": 192276,
+        "end_ms": 202385
+      },
+      {
+        "speaker": "HostA",
+        "text": "那像看摔跤比赛这种 vicarious thrills 呢？算不算变相发泄？",
+        "start_ms": 202796,
+        "end_ms": 207655
+      },
+      {
+        "speaker": "HostB",
+        "text": "vicarious thrills 是替代性刺激，看别人打架自己爽。但研究说这也会让你保持在高唤醒状态，所以不是真正的管理 anger。",
+        "start_ms": 208099,
+        "end_ms": 219410
+      },
+      {
+        "speaker": "HostA",
+        "text": "所以核心是降低唤醒水平，而不是追求爽感。",
+        "start_ms": 219828,
+        "end_ms": 223825
+      },
+      {
+        "speaker": "HostB",
+        "text": "没错。下次你想 rant 的时候，试试先深呼吸十秒，或者去散个步。你会发现，那股劲过去之后，事情没那么严重。",
+        "start_ms": 224161,
+        "end_ms": 234323
+      },
+      {
+        "speaker": "HostA",
+        "text": "听起来像给情绪踩刹车，而不是踩油门。",
+        "start_ms": 234669,
+        "end_ms": 238039
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，而且记住那句英文：Don't dwell on it. Just cool down and let it go. 这比任何发泄都管用。",
+        "start_ms": 238539,
+        "end_ms": 246559
+      }
+    ]
+  },
+  {
+    "id": "english-immersion-demo-catharsis",
+    "date": "2026-12-17",
+    "title": "[全英磨耳朵] Ranting, Gossip, and Sunlight",
+    "summary": "Why venting doesn't work, how gossip can be good for you, and why we might need more sun.",
+    "cast": "Jenny × Guy (Edge-TTS)",
+    "audio_file": "audio/2026-12-17-english-immersion-demo.mp3",
+    "file_size": 4475132,
+    "duration_sec": 280,
+    "created_at": "2026-12-16T16:06:38.028025+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "So, I had one of those days. Got cut off in traffic, then my phone decided to update right when I needed it. I was so mad I just had to vent to my roommate.",
+        "start_ms": 3500,
+        "end_ms": 14732
+      },
+      {
+        "speaker": "HostB",
+        "text": "Oh, the classic venting session. Feels good in the moment, right? Like you're letting off steam.",
+        "start_ms": 15153,
+        "end_ms": 22977
+      },
+      {
+        "speaker": "HostA",
+        "text": "Exactly. But then I started wondering... does it actually help? Or am I just reheating my own anger?",
+        "start_ms": 23492,
+        "end_ms": 31580
+      },
+      {
+        "speaker": "HostB",
+        "text": "Funny you should ask. There's actually research on this. A 2002 study had angry people punch a bag or sit quietly. The ones who punched? They stayed angrier and got more aggressive.",
+        "start_ms": 32051,
+        "end_ms": 46619
+      },
+      {
+        "speaker": "HostA",
+        "text": "Wait, so punching a pillow makes you angrier? That's the opposite of what we're told.",
+        "start_ms": 47163,
+        "end_ms": 53259
+      },
+      {
+        "speaker": "HostB",
+        "text": "Yeah, and a 2024 meta-analysis of over 150 studies confirmed it. High-arousal activities like screaming into a pillow or punching keep you revved up. Low-arousal stuff like deep breathing actually calms you down.",
+        "start_ms": 53700,
+        "end_ms": 68292
+      },
+      {
+        "speaker": "HostA",
+        "text": "So the key is to not stay in that heightened state. But it's hard to resist the urge to rant, isn't it?",
+        "start_ms": 68841,
+        "end_ms": 75705
+      },
+      {
+        "speaker": "HostB",
+        "text": "It is. But you can practice pausing. Like, take a breath before reacting. A friend of mine started doing that when someone cuts him off—he just shakes his head, changes lanes, and lets it go.",
+        "start_ms": 76172,
+        "end_ms": 89924
+      },
+      {
+        "speaker": "HostA",
+        "text": "That sounds easier said than done. But okay, so ranting is out. What about gossip? I've always felt a bit guilty about enjoying celebrity gossip, but recently I've realized it can be a nice escape.",
+        "start_ms": 90394,
+        "end_ms": 104746
+      },
+      {
+        "speaker": "HostB",
+        "text": "Oh, gossip gets a bad rap. But it can serve a real purpose. When you're in a new place or feeling isolated, a little harmless gossip can give you a sense of connection and security.",
+        "start_ms": 105160,
+        "end_ms": 117184
+      },
+      {
+        "speaker": "HostA",
+        "text": "Right? Like when I moved to a new city, reading about celebrity drama made me feel less alone. It's like a tiny vacation from my own problems.",
+        "start_ms": 117562,
+        "end_ms": 127906
+      },
+      {
+        "speaker": "HostB",
+        "text": "Exactly. And it's not just celebrities. Literary gossip, like the buzz around a new novel, can be a fun distraction. It gives your brain a break from the heavy stuff.",
+        "start_ms": 128297,
+        "end_ms": 140777
+      },
+      {
+        "speaker": "HostA",
+        "text": "So it's like a harmless guilty pleasure that actually helps you cope. But let's switch gears—what about nostalgia? I've been feeling super nostalgic about my childhood home lately.",
+        "start_ms": 141204,
+        "end_ms": 153108
+      },
+      {
+        "speaker": "HostB",
+        "text": "Nostalgia is a powerful thing. It connects your past and present selves, especially during big life changes. But the home you remember is never the same when you go back.",
+        "start_ms": 153469,
+        "end_ms": 164989
+      },
+      {
+        "speaker": "HostA",
+        "text": "Tell me about it. I visited my old neighborhood and it was totally different. But still, there were moments that felt just like when I was a kid.",
+        "start_ms": 165366,
+        "end_ms": 175302
+      },
+      {
+        "speaker": "HostB",
+        "text": "That's the bittersweet part. You can't go home again, but the memories stay with you. And that's okay.",
+        "start_ms": 175665,
+        "end_ms": 183633
+      },
+      {
+        "speaker": "HostA",
+        "text": "Speaking of identity, I recently hurt my ankle and couldn't run for a while. It made me realize how much of my identity is tied to being a runner.",
+        "start_ms": 184150,
+        "end_ms": 193534
+      },
+      {
+        "speaker": "HostB",
+        "text": "Injuries can be a real identity crisis. Athletes often struggle when they can't compete because their whole sense of self is built around their sport.",
+        "start_ms": 193864,
+        "end_ms": 203128
+      },
+      {
+        "speaker": "HostA",
+        "text": "Yeah, I felt lost. But I read about how retired athletes cope—they find new activities and communities to anchor themselves.",
+        "start_ms": 203481,
+        "end_ms": 212457
+      },
+      {
+        "speaker": "HostB",
+        "text": "Exactly. It's about having multiple pillars in your life. So if one gets knocked out, you don't collapse.",
+        "start_ms": 212808,
+        "end_ms": 221400
+      },
+      {
+        "speaker": "HostA",
+        "text": "That's a good lesson. And it makes me think about other things I take for granted, like the sun. I've always been told to avoid it, but now I'm hearing it's actually good for you.",
+        "start_ms": 221863,
+        "end_ms": 233431
+      },
+      {
+        "speaker": "HostB",
+        "text": "Yeah, there's a new book arguing that we've become too sun-phobic. Moderate sun exposure has benefits for vitamin D, blood pressure, even mood.",
+        "start_ms": 233855,
+        "end_ms": 243551
+      },
+      {
+        "speaker": "HostA",
+        "text": "Wait, so the sun isn't the enemy? I mean, I still wear sunscreen, but maybe I should get outside more.",
+        "start_ms": 243868,
+        "end_ms": 251380
+      },
+      {
+        "speaker": "HostB",
+        "text": "Everything in moderation. Get some sun, but don't overdo it. The key is balance.",
+        "start_ms": 251817,
+        "end_ms": 259233
+      },
+      {
+        "speaker": "HostA",
+        "text": "Balance seems to be the theme here—balance your anger, your distractions, your identity, your sun exposure.",
+        "start_ms": 259545,
+        "end_ms": 266793
+      },
+      {
+        "speaker": "HostB",
+        "text": "Life's all about finding that middle ground. And sometimes, a little gossip or nostalgia or sunshine is exactly what you need.",
+        "start_ms": 267180,
+        "end_ms": 275628
+      }
+    ]
+  },
+  {
+    "id": "daily-brief-2026-12-16-tiandou-youyi",
+    "date": "2026-12-16",
+    "title": "AI会动手了，账单也来了（恬豆×又一试听版）",
+    "summary": "谷歌让AI接管你的鼠标，英伟达却腰斩，维基百科被爬虫拖垮——这轮技术周期开始算账了。",
+    "cast": "恬豆 × 又一",
+    "audio_file": "audio/2026-12-16-tiandou-youyi.mp3",
+    "file_size": 6510593,
+    "duration_sec": 407,
+    "created_at": "2026-12-16T15:49:23.064197+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "你有没有发现，最近关于AI的新闻，画风突然变了？",
+        "start_ms": 3500,
+        "end_ms": 8280
+      },
+      {
+        "speaker": "HostB",
+        "text": "嗯，以前都是“AI又能干什么了”，现在变成“AI这事儿得花多少钱”。",
+        "start_ms": 8643,
+        "end_ms": 15043
+      },
+      {
+        "speaker": "HostA",
+        "text": "对，就那种……从炫技进入算账阶段的感觉。今天简报里最扎眼的就是谷歌把电脑操控免费开放给Mac用户，另一边英伟达49天腰斩。",
+        "start_ms": 15553,
+        "end_ms": 29006
+      },
+      {
+        "speaker": "HostB",
+        "text": "这两件事放一起特别有意思。谷歌让你免费使唤AI替你点鼠标，英伟达的股价却在告诉你，市场开始怀疑这波基建投入能不能回本。",
+        "start_ms": 29375,
+        "end_ms": 41391
+      },
+      {
+        "speaker": "HostA",
+        "text": "等一下，电脑操控具体是干嘛？是AI能自己打开软件帮我干活？",
+        "start_ms": 41829,
+        "end_ms": 47445
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，它能在后台窗口里看你屏幕、点按钮、敲键盘。比如你有一堆PDF，要把参数填到网页表单里，它就自己一个个抓出来填好，你还能实时看它每一步在干嘛。",
+        "start_ms": 47779,
+        "end_ms": 62068
+      },
+      {
+        "speaker": "HostA",
+        "text": "这听着像请了个实习生坐我旁边，但我不太放心它动我电脑。",
+        "start_ms": 62372,
+        "end_ms": 67570
+      },
+      {
+        "speaker": "HostB",
+        "text": "所以谷歌特意做了实时预览，让你盯着。说白了，AI代理就是从“给建议”变成“替你做”，但责任边界还没划清楚。",
+        "start_ms": 67945,
+        "end_ms": 78420
+      },
+      {
+        "speaker": "HostA",
+        "text": "那对开发者来说，桌面自动化这个老赛道是不是直接被大厂免费能力碾了？",
+        "start_ms": 78962,
+        "end_ms": 85649
+      },
+      {
+        "speaker": "HostB",
+        "text": "通用功能肯定被挤压，但“帮人把跨软件流程串起来”的细分需求反而更值钱。就像免费导航普及了，但定制物流路线规划照样有人付费。",
+        "start_ms": 85977,
+        "end_ms": 98777
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有个事，纽约时报跟谷歌签了AI授权，内容开始按训练费明码标价了。这是不是意味着以后AI回答里会越来越多带版权来源的摘要？",
+        "start_ms": 99192,
+        "end_ms": 111156
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，高质量原创内容成了稀缺原料，媒体从被白嫖转向收租。做垂直、可溯源、有独家信息的内容，议价权会越来越高。",
+        "start_ms": 111494,
+        "end_ms": 123693
+      },
+      {
+        "speaker": "HostA",
+        "text": "但维基百科那边就惨了，硬件成本翻三倍，还被AI爬虫拖垮服务器。这算不算公共知识基础设施在替商业模型买单？",
+        "start_ms": 124222,
+        "end_ms": 135742
+      },
+      {
+        "speaker": "HostB",
+        "text": "这就是隐性成本。维基靠捐赠运转，一边付更贵的电和机器，一边被免费抓走内容去训练模型。就像小区公共健身器材被搬去开收费健身房。",
+        "start_ms": 136052,
+        "end_ms": 149505
+      },
+      {
+        "speaker": "HostA",
+        "text": "听起来很美好，但实际落地不会踩坑吗？比如韩国那个全民AI，上线首日就翻车，答案错误、卡顿、访问不畅。",
+        "start_ms": 149808,
+        "end_ms": 160074
+      },
+      {
+        "speaker": "HostB",
+        "text": "这就是演示和真实用户量之间的差距。多平台协同、高并发、内容准确性，工程难题一个都跑不掉。免费公共AI短期更适合尝鲜，重要决策别全信。",
+        "start_ms": 160534,
+        "end_ms": 174640
+      },
+      {
+        "speaker": "HostA",
+        "text": "那甲骨文疑似放弃VirtualBox，免费虚拟机时代落幕，这跟我们普通人有什么关系？",
+        "start_ms": 175083,
+        "end_ms": 182502
+      },
+      {
+        "speaker": "HostB",
+        "text": "如果你还在用VirtualBox跑旧系统，该考虑迁移了。依赖大公司顺手维护的免费工具，断供风险一直存在，关键工具链得有替代方案。",
+        "start_ms": 182842,
+        "end_ms": 195146
+      },
+      {
+        "speaker": "HostA",
+        "text": "接下来这条我觉得挺开脑洞的，医生时薪500美元克隆自己，药企开始采访AI替身。",
+        "start_ms": 195610,
+        "end_ms": 203577
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，把个人专业经验数字化授权出去，按次或按时收费。药企每年花几十亿美元研究医生为什么这样开药，AI克隆能更快更便宜地批量获取答案。",
+        "start_ms": 203919,
+        "end_ms": 218130
+      },
+      {
+        "speaker": "HostA",
+        "text": "那普通专业人士是不是也能搞个数字分身当副业？",
+        "start_ms": 218530,
+        "end_ms": 222736
+      },
+      {
+        "speaker": "HostB",
+        "text": "垂直领域的专家数字分身可能是低门槛切入点，但隐私和合规得先想清楚。就像你把家钥匙给保洁，得先签好协议。",
+        "start_ms": 223277,
+        "end_ms": 233726
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有给牛戴智能项圈的Halter估值53亿美元，农业科技还有金矿。这名字听着像做健身手环的。",
+        "start_ms": 234182,
+        "end_ms": 244579
+      },
+      {
+        "speaker": "HostB",
+        "text": "它用太阳能和传感器帮牧场远程管理牛群、提高产奶效率，本质是把硬件订阅模式搬进传统畜牧业。别只盯着AI和消费互联网，传统行业的数字化缝隙里同样有生意。",
+        "start_ms": 245104,
+        "end_ms": 261169
+      },
+      {
+        "speaker": "HostA",
+        "text": "然后就是英伟达49天腰斩，市值蒸发近2.9万亿美元，30日波动率创20年极值。这温度计碎得有点突然。",
+        "start_ms": 261525,
+        "end_ms": 273228
+      },
+      {
+        "speaker": "HostB",
+        "text": "导火索包括CEO丑闻引发的国会调查、出口管制收紧和自研芯片竞争。市场开始质疑算力投入能否换来利润，市盈率跌到2008年以来最低。热门赛道也会剧烈回撤。",
+        "start_ms": 273594,
+        "end_ms": 289659
+      },
+      {
+        "speaker": "HostA",
+        "text": "那民主党要收数据中心能源税，峰值能耗20兆瓦起征，十年筹4400多亿美元。这是不是意味着AI服务的成本要被重新定价？",
+        "start_ms": 290165,
+        "end_ms": 302469
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，亚马逊、微软、Meta这些巨头直接承压。选址和能效会成为算力成本的关键变量。就像开工厂，电费一涨，选址逻辑全变。",
+        "start_ms": 302924,
+        "end_ms": 315411
+      },
+      {
+        "speaker": "HostA",
+        "text": "FDA批准首款一管血查百种癌的检测，但专家泼冷水，说大型试验没效发现早期癌症，小试验漏检65%。公司股价反而跌11%。",
+        "start_ms": 315778,
+        "end_ms": 329518
+      },
+      {
+        "speaker": "HostB",
+        "text": "技术获批和临床真正有用之间落差很大。体检项目要看清证据等级，别被高科技筛查营销带节奏。",
+        "start_ms": 330003,
+        "end_ms": 339224
+      },
+      {
+        "speaker": "HostA",
+        "text": "台积电再砸226亿美元在得州建厂，芯片制造继续美国化。这会不会推高电子产品价格？",
+        "start_ms": 339664,
+        "end_ms": 348885
+      },
+      {
+        "speaker": "HostB",
+        "text": "制造成本会推高，但也带来区域就业和配套产业机会。半导体制造和配套工程岗位值得关注。",
+        "start_ms": 349240,
+        "end_ms": 357782
+      },
+      {
+        "speaker": "HostA",
+        "text": "最后加餐部分，别让反馈石沉大海，用一次5分钟调查撬动产品进化。这标题挺戳人的。",
+        "start_ms": 358200,
+        "end_ms": 367343
+      },
+      {
+        "speaker": "HostB",
+        "text": "核心是低门槛高频率，调查控制在5分钟内，设即时奖励。然后把反馈转化为可追踪的行动清单，公开宣布我们根据反馈做了什么，形成信任飞轮。",
+        "start_ms": 367817,
+        "end_ms": 381975
+      },
+      {
+        "speaker": "HostA",
+        "text": "用随机奖励和稀缺性设计，前10名限量马克杯，其余抽免费月卡，这招挺会玩。",
+        "start_ms": 382353,
+        "end_ms": 390477
+      },
+      {
+        "speaker": "HostB",
+        "text": "早鸟稀缺奖加普惠抽奖，低成本撬动高响应。反馈不是形式，是驱动增长的关键输入。Your input really does make a difference。",
+        "start_ms": 390945,
+        "end_ms": 402831
+      }
+    ]
+  },
+  {
+    "id": "daily-brief-2026-12-16",
+    "date": "2026-12-16",
+    "title": "AI会动手了，账单也来了",
+    "summary": "谷歌让AI接管你的鼠标，英伟达却腰斩，维基百科被爬虫拖垮——这轮技术周期开始算账了。",
+    "cast": "七海 Nana7mi × 阿梓",
+    "audio_file": "audio/2026-12-16.mp3",
+    "file_size": 6318750,
+    "duration_sec": 395,
+    "created_at": "2026-12-16T15:38:16.910409+00:00",
+    "script": [
+      {
+        "speaker": "HostA",
+        "text": "你有没有发现，最近关于AI的新闻，画风突然变了？",
+        "start_ms": 3500,
+        "end_ms": 7523
+      },
+      {
+        "speaker": "HostB",
+        "text": "嗯，以前都是“AI又能干什么了”，现在变成“AI这事儿得花多少钱”。",
+        "start_ms": 7980,
+        "end_ms": 14249
+      },
+      {
+        "speaker": "HostA",
+        "text": "对，就那种……从炫技进入算账阶段的感觉。今天简报里最扎眼的就是谷歌把电脑操控免费开放给Mac用户，另一边英伟达49天腰斩。",
+        "start_ms": 14746,
+        "end_ms": 26867
+      },
+      {
+        "speaker": "HostB",
+        "text": "这两件事放一起特别有意思。谷歌让你免费使唤AI替你点鼠标，英伟达的股价却在告诉你，市场开始怀疑这波基建投入能不能回本。",
+        "start_ms": 27243,
+        "end_ms": 39129
+      },
+      {
+        "speaker": "HostA",
+        "text": "等一下，电脑操控具体是干嘛？是AI能自己打开软件帮我干活？",
+        "start_ms": 39568,
+        "end_ms": 44584
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，它能在后台窗口里看你屏幕、点按钮、敲键盘。比如你有一堆PDF，要把参数填到网页表单里，它就自己一个个抓出来填好，你还能实时看它每一步在干嘛。",
+        "start_ms": 45086,
+        "end_ms": 59323
+      },
+      {
+        "speaker": "HostA",
+        "text": "这听着像请了个实习生坐我旁边，但我不太放心它动我电脑。",
+        "start_ms": 59641,
+        "end_ms": 64239
+      },
+      {
+        "speaker": "HostB",
+        "text": "所以谷歌特意做了实时预览，让你盯着。说白了，AI代理就是从“给建议”变成“替你做”，但责任边界还没划清楚。",
+        "start_ms": 64573,
+        "end_ms": 75335
+      },
+      {
+        "speaker": "HostA",
+        "text": "那对开发者来说，桌面自动化这个老赛道是不是直接被大厂免费能力碾了？",
+        "start_ms": 75735,
+        "end_ms": 81717
+      },
+      {
+        "speaker": "HostB",
+        "text": "通用功能肯定被挤压，但“帮人把跨软件流程串起来”的细分需求反而更值钱。就像免费导航普及了，但定制物流路线规划照样有人付费。",
+        "start_ms": 82196,
+        "end_ms": 95884
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有个事，纽约时报跟谷歌签了AI授权，内容开始按训练费明码标价了。这是不是意味着以后AI回答里会越来越多带版权来源的摘要？",
+        "start_ms": 96193,
+        "end_ms": 107138
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，高质量原创内容成了稀缺原料，媒体从被白嫖转向收租。做垂直、可溯源、有独家信息的内容，议价权会越来越高。",
+        "start_ms": 107559,
+        "end_ms": 119758
+      },
+      {
+        "speaker": "HostA",
+        "text": "但维基百科那边就惨了，硬件成本翻三倍，还被AI爬虫拖垮服务器。这算不算公共知识基础设施在替商业模型买单？",
+        "start_ms": 120079,
+        "end_ms": 129953
+      },
+      {
+        "speaker": "HostB",
+        "text": "这就是隐性成本。维基靠捐赠运转，一边付更贵的电和机器，一边被免费抓走内容去训练模型。就像小区公共健身器材被搬去开收费健身房。",
+        "start_ms": 130405,
+        "end_ms": 144224
+      },
+      {
+        "speaker": "HostA",
+        "text": "听起来很美好，但实际落地不会踩坑吗？比如韩国那个全民AI，上线首日就翻车，答案错误、卡顿、访问不畅。",
+        "start_ms": 144774,
+        "end_ms": 153917
+      },
+      {
+        "speaker": "HostB",
+        "text": "这就是演示和真实用户量之间的差距。多平台协同、高并发、内容准确性，工程难题一个都跑不掉。免费公共AI短期更适合尝鲜，重要决策别全信。",
+        "start_ms": 154253,
+        "end_ms": 169979
+      },
+      {
+        "speaker": "HostA",
+        "text": "那甲骨文疑似放弃VirtualBox，免费虚拟机时代落幕，这跟我们普通人有什么关系？",
+        "start_ms": 170459,
+        "end_ms": 177329
+      },
+      {
+        "speaker": "HostB",
+        "text": "如果你还在用VirtualBox跑旧系统，该考虑迁移了。依赖大公司顺手维护的免费工具，断供风险一直存在，关键工具链得有替代方案。",
+        "start_ms": 177818,
+        "end_ms": 190174
+      },
+      {
+        "speaker": "HostA",
+        "text": "接下来这条我觉得挺开脑洞的，医生时薪500美元克隆自己，药企开始采访AI替身。",
+        "start_ms": 190478,
+        "end_ms": 198027
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，把个人专业经验数字化授权出去，按次或按时收费。药企每年花几十亿美元研究医生为什么这样开药，AI克隆能更快更便宜地批量获取答案。",
+        "start_ms": 198382,
+        "end_ms": 212201
+      },
+      {
+        "speaker": "HostA",
+        "text": "那普通专业人士是不是也能搞个数字分身当副业？",
+        "start_ms": 212615,
+        "end_ms": 216377
+      },
+      {
+        "speaker": "HostB",
+        "text": "垂直领域的专家数字分身可能是低门槛切入点，但隐私和合规得先想清楚。就像你把家钥匙给保洁，得先签好协议。",
+        "start_ms": 216876,
+        "end_ms": 227638
+      },
+      {
+        "speaker": "HostA",
+        "text": "还有给牛戴智能项圈的Halter估值53亿美元，农业科技还有金矿。这名字听着像做健身手环的。",
+        "start_ms": 228088,
+        "end_ms": 237048
+      },
+      {
+        "speaker": "HostB",
+        "text": "它用太阳能和传感器帮牧场远程管理牛群、提高产奶效率，本质是把硬件订阅模式搬进传统畜牧业。别只盯着AI和消费互联网，传统行业的数字化缝隙里同样有生意。",
+        "start_ms": 237447,
+        "end_ms": 253565
+      },
+      {
+        "speaker": "HostA",
+        "text": "然后就是英伟达49天腰斩，市值蒸发近2.9万亿美元，30日波动率创20年极值。这温度计碎得有点突然。",
+        "start_ms": 253911,
+        "end_ms": 264308
+      },
+      {
+        "speaker": "HostB",
+        "text": "导火索包括CEO丑闻引发的国会调查、出口管制收紧和自研芯片竞争。市场开始质疑算力投入能否换来利润，市盈率跌到2008年以来最低。热门赛道也会剧烈回撤。",
+        "start_ms": 264834,
+        "end_ms": 281683
+      },
+      {
+        "speaker": "HostA",
+        "text": "那民主党要收数据中心能源税，峰值能耗20兆瓦起征，十年筹4400多亿美元。这是不是意味着AI服务的成本要被重新定价？",
+        "start_ms": 281989,
+        "end_ms": 292856
+      },
+      {
+        "speaker": "HostB",
+        "text": "对，亚马逊、微软、Meta这些巨头直接承压。选址和能效会成为算力成本的关键变量。就像开工厂，电费一涨，选址逻辑全变。",
+        "start_ms": 293261,
+        "end_ms": 306035
+      },
+      {
+        "speaker": "HostA",
+        "text": "FDA批准首款一管血查百种癌的检测，但专家泼冷水，说大型试验没效发现早期癌症，小试验漏检65%。公司股价反而跌11%。",
+        "start_ms": 306406,
+        "end_ms": 319310
+      },
+      {
+        "speaker": "HostB",
+        "text": "技术获批和临床真正有用之间落差很大。体检项目要看清证据等级，别被高科技筛查营销带节奏。",
+        "start_ms": 319660,
+        "end_ms": 329508
+      },
+      {
+        "speaker": "HostA",
+        "text": "台积电再砸226亿美元在得州建厂，芯片制造继续美国化。这会不会推高电子产品价格？",
+        "start_ms": 330040,
+        "end_ms": 338399
+      },
+      {
+        "speaker": "HostB",
+        "text": "制造成本会推高，但也带来区域就业和配套产业机会。半导体制造和配套工程岗位值得关注。",
+        "start_ms": 338758,
+        "end_ms": 347849
+      },
+      {
+        "speaker": "HostA",
+        "text": "最后加餐部分，别让反馈石沉大海，用一次5分钟调查撬动产品进化。这标题挺戳人的。",
+        "start_ms": 348304,
+        "end_ms": 356324
+      },
+      {
+        "speaker": "HostB",
+        "text": "核心是低门槛高频率，调查控制在5分钟内，设即时奖励。然后把反馈转化为可追踪的行动清单，公开宣布我们根据反馈做了什么，形成信任飞轮。",
+        "start_ms": 356735,
+        "end_ms": 371024
+      },
+      {
+        "speaker": "HostA",
+        "text": "用随机奖励和稀缺性设计，前10名限量马克杯，其余抽免费月卡，这招挺会玩。",
+        "start_ms": 371558,
+        "end_ms": 378689
+      },
+      {
+        "speaker": "HostB",
+        "text": "早鸟稀缺奖加普惠抽奖，低成本撬动高响应。反馈不是形式，是驱动增长的关键输入。Your input really does make a difference。",
+        "start_ms": 379127,
+        "end_ms": 390856
+      }
+    ]
+  }
+]
